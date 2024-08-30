@@ -1,6 +1,4 @@
-## Stellar Culture
-
-# TV Shows
+## TV Shows
 
 # Thrones of Minevia
 Fantasy setting similar to GoT and The Witcher
