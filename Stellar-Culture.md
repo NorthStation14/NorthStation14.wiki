@@ -3,6 +3,10 @@
 ## Thrones of Minevia
 Fantasy setting similar to GoT and The Witcher
 
+**Maps**
+https://inkarnate.com/m/57lA92
+https://inkarnate.com/m/vlZmzE
+
 Main Plot Points:
 
 1. The empire of Minevia seeks to dominate the continent of Caeniff and establish colonies on the continent of Aetarra which was ravaged by an ancient nemesis. Aubagne the rival to Minevia seeks to undermine the empire through underhanded means.
