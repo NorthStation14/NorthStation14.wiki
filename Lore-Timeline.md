@@ -94,13 +94,13 @@ Although we previously thought the Galvani were a threat, it would appear that n
 
 # 2110
 ## Reluctance
-** 18.04.2110** - An excerpt from statement put out by head of Human-Galvani relations Jason Gibson:
+**18.04.2110** - An excerpt from statement put out by head of Human-Galvani relations Jason Gibson:
 
 I know there is great variation in opinions of Galvani by Pithok and Humans alike, however, as an organization, our government has decided to carefully evaluate the threat level posed by the Slogath. Although we do not necessarily have full trust in the Galvani, we believe the Slogath could be an existential threat to the galaxy. It is unknown how massive the Slogath territory is, but it is likely that all life that isn’t Slogath has been purged or expelled. Evidence of this was shared with us, but also discovered by Captain Zarak of the UNSS Pathfinder, and his crew. Zarak was given access to to Galvani space and escorted to the border with the Slogath. Zarak and a small contingency of his crew left behind the Pathfinder onboard a small frigate used by the Galvani as scouts. During this mission, evidence of the Koatee struggle and even some Galvani and former Pithok worlds was found. We do not have a number that can be place for the number of casualties, however, that number likely exceeds the Trillions. The Slogath must be stopped at all costs. Tony reiterate, we are not allied with the Galvani, but we are looking to secure a defensive pact against them.
 
 # 2114
 ## Shadows in the Void
-** 11.02.2114**- Infiltration Agents return to Earth from Galvani space. Bringing new evidence to light, it would appear the Slogath and Galvani have been in conflict long before the attack against Pyra. It has now been brought to light that the Galvani have actually shifted from the previous government. The administration which attacked Pyra had been discovered to be extremely corrupt and funded by Slogath propagandists. The Slogath intended to destroy the Galvani and all who could unite with them against the Slogath. The attack on Pyra was intended to start a devistating 2 front conflict against the Galvani weakening the frontline.
+**11.02.2114**- Infiltration Agents return to Earth from Galvani space. Bringing new evidence to light, it would appear the Slogath and Galvani have been in conflict long before the attack against Pyra. It has now been brought to light that the Galvani have actually shifted from the previous government. The administration which attacked Pyra had been discovered to be extremely corrupt and funded by Slogath propagandists. The Slogath intended to destroy the Galvani and all who could unite with them against the Slogath. The attack on Pyra was intended to start a devistating 2 front conflict against the Galvani weakening the frontline.
 
 # 2116
 ## The Federation
