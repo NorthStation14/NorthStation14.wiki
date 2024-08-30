@@ -4,8 +4,8 @@
 Fantasy setting similar to GoT and The Witcher
 
 **Maps**
-https://inkarnate.com/m/57lA92
-https://inkarnate.com/m/vlZmzE
+* Continent of Aetarra https://inkarnate.com/m/57lA92
+* Continent of Caeniff https://inkarnate.com/m/vlZmzE
 
 Main Plot Points:
 
