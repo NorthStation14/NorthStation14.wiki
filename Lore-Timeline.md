@@ -295,11 +295,7 @@ The conspiracy theorist claims that the man intruding into the studio is none ot
    - **Motivation**: Caldwell's interview with Detective Zil’karn put a spotlight on the Federation’s involvement in the Jared Brown case and questioned the legitimacy and fairness of the Federation’s intervention. This theory suggests that the Federation might have viewed Caldwell as a threat to their image and decided to silence him.
    - **Evidence**: A conspiracy theorist's video claims that the man seen assassinating Caldwell in his dressing room is Andrzej Kowalski, a notorious hitman allegedly associated with the Federation.
 
-2. **Centauri Nationalist Theory**:
-   - **Motivation**: Given Caldwell's questioning of the Federation’s actions, this theory posits that Centauri nationalists, who viewed the Federation's intervention as an infringement on their sovereignty, might have seen Caldwell as a traitor or a Federation sympathizer.
-   - **Evidence**: Kowalski has allegedly been seen on Alpha Centauri on multiple occasions in the last 100 years. A subsequent theory suggests that cryogenic technology was discovered in a Corinian cache and that the Federation has been preserving Kowalski, only unfreezing him and deploying him when they need someone eliminated. Kowalski's military records also show him in the Terran Marine Corps, Terran Special Forces, and numerous military contractor companies.
-
-3. **Personal Vendetta Theory**:
+2. **Personal Vendetta Theory**:
    - **Motivation**: This theory suggests that Caldwell might have had personal enemies unrelated to the broader political context, who used the public tension as a cover for their actions.
    - **Evidence**: There is no specific evidence pointing to personal motives, making this theory less likely but still possible given the public nature of his work.
 
