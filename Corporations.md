@@ -1,4 +1,4 @@
-![Barbossa](https://github.com/user-attachments/assets/30d469e5-8fe7-4891-aab2-b709c27416a3)
+![Barbossa](https://github.com/user-attachments/assets/5241110d-6503-422a-ba7c-5120bbc1baaf)
 _The logo for Barbossa Research_
 
 # Barbossa Research
