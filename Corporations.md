@@ -7,6 +7,7 @@ Founded originally as Barbossa Aerospace by Manuel Barbossa, this corporation to
 _The logo for Barbossa Research_
 
 # Star Shield
-![Starshield](https://github.com/user-attachments/assets/f4484a40-85bf-4294-b1a3-f0a733657b3e)
+
+![Starshield](https://github.com/user-attachments/assets/70674ac3-15d1-46f7-aa8e-6f8c5cf4d81c)
 
 _The logo for Star Shield Secure Solutions_
