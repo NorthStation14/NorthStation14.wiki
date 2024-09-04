@@ -1,0 +1,10 @@
+![Barbossa](https://github.com/user-attachments/assets/30d469e5-8fe7-4891-aab2-b709c27416a3)
+_The logo for Barbossa Research_
+
+# Barbossa Research
+Founded originally as Barbossa Aerospace by Manuel Barbossa, this corporation took the lead in space travel innovations following the death of Billionaire Elon Musk in the year 2033. Noteable achievements include the colonization mission of Alpha Centauri in 2034 and the integration of the Pithok hyperdrive in the year 2088.
+
+![Starshield](https://github.com/user-attachments/assets/f4484a40-85bf-4294-b1a3-f0a733657b3e)
+_The logo for Star Shield Secure Solutions_
+
+# Star Shield
