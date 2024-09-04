@@ -29,7 +29,7 @@ A race they call Wide Eye has attacked them leaving 10 ships to escape under fir
 
 # 2090
 ## Alpha Centauri
-**23.07.2090**- In the year 2034, Barbossa Research sent a small ship of 1000 cryogenically preserved embryos along with a team of 20 preserved men and women to Alpha Centauri riding a solar sail propelled by lasers and a payload of small nuclear explosives to Alpha Centauri at 20% the speed of light. The mission was mean for these men and women to use the explosives to slow the ship down and capture within Alpha Centauri orbit. It is expected that the embryos are thawed and raised in preparation for colonization of the habitable body.
+**23.07.2090**- In the year 2034, Barbossa Aerospace sent a small ship of 1000 cryogenically preserved embryos along with a team of 20 preserved men and women to Alpha Centauri riding a solar sail propelled by lasers and a payload of small nuclear explosives to Alpha Centauri at 20% the speed of light. The mission was mean for these men and women to use the explosives to slow the ship down and capture within Alpha Centauri orbit. It is expected that the embryos are thawed and raised in preparation for colonization of the habitable body.
 
 Today we had a successful trip using hyperdrive to arrive at Alpha Centauri. We plan to make contact with our brave colonists.
 
