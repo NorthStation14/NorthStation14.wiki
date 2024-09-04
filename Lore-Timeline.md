@@ -1,4 +1,4 @@
-NorthStation
+# **NorthStation Timeline**
 # 2080
 ## Marie Curie Research Post
 **14.09.2080**- The sound of cheers rang from Mission Control, as we received the first test communication from the crew of Curie Research Station on the Plutonian North Pole. Humanity had finally established themselves all across the Solar System.
@@ -292,6 +292,9 @@ Detective Zil’karn: * The Pithok leans back into his comfy seat, he almost loo
 Four days later, Ethan Caldwell was found shot dead in his studio after hours. A Terran citizen and well-known conspiracy theorist living on Alpha Centauri posted a new video on social media. In the video, he claimed that his hacking team had allegedly found deleted security footage from Caldwell’s dressing room. The somewhat blurred video depicts a man in his mid-40s slowly opening the door behind Caldwell. The man then draws a silenced handgun from a holster under his coat and puts it against Caldwell’s head. Caldwell turns around to face the intruder with his arms held up, seemingly pleading for his life. The gun is fired, leaving a hole between Caldwell’s eyes, and he collapses backward onto his dressing table as the unknown man quickly fires another bullet into the camera.
 
 The conspiracy theorist claims that the man intruding into the studio is none other than Andrzej Kowalski, a notorious hitman whose allegiance is to the Federation and its dirty work.
+
+![Caldwell Death](https://github.com/user-attachments/assets/a2ccd3f7-48ec-49ab-935f-351c01ff3da9)
+_An image depicts the alleged silhouette of Andrzej Kowalski in the Caldwell dressing room._
 
 ### Theories and Speculation
 
