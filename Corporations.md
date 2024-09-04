@@ -7,6 +7,8 @@ _The logo for Barbossa Research_
 
 # Star Shield
 
+This company was founded Admiral Rickard Gonte in the year 2112
+
 ![Starshield](https://github.com/user-attachments/assets/70674ac3-15d1-46f7-aa8e-6f8c5cf4d81c)
 
 _The logo for Star Shield Secure Solutions_
