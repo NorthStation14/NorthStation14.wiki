@@ -1,8 +1,7 @@
 # Barbossa Research
 Founded originally as Barbossa Aerospace by Manuel Barbossa, this corporation took the lead in space travel innovations following the death of Billionaire Elon Musk in the year 2033. Noteable achievements include the colonization mission of Alpha Centauri in 2034 and the integration of the Pithok hyperdrive in the year 2088.
 
-
-![Barbossa](https://github.com/user-attachments/assets/5241110d-6503-422a-ba7c-5120bbc1baaf)
+![Barbossa](https://github.com/user-attachments/assets/373ccb17-0e76-40db-bb57-f24a7a85f135)
 
 _The logo for Barbossa Research_
 
