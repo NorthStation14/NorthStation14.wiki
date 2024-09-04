@@ -348,3 +348,35 @@ I believe we have learned our lesson, and it is time to reopen diplomatic channe
 This is why I continue to be re-elected—because I always have the best interest of Centauri in mind.
 
 **04.08.2163**- Trade routes between Centauri Free territory and the Federation have reopened. The 2 nations remain neutral, but economically tied.
+
+# 2170
+## Dynubis
+**28.10.2170**- Excerpt from captain's log aboard the BAS Dynubis:
+
+This is Captain David Bowken of the Barbossa Aerospace Ship Dynubis, reporting our arrival to a new star. It is a Blue Dwarf and I've dubbed it Bowken. I've charted a total of 2 planets along with a few moons. The first, Bowken I appears to be a barren planet, approximately the size of mars. Observartions indicate that Bowken I is tidally locked to it's star along with a molten see on the illuminated hemisphere which envelopes large mountainous islands.
+
+The second planet to be charted is Bowken II, it appears to be a large terrestrial planet, approximately half the size of Jupiter. Bioscans show signs of life on the surface. Bowken II appears to hold two moons within it's gravitational pull. While we do find signs of life, we also find high levels of radioactive material signatures.
+
+The next body I will be charting is Bowken IIa, the first moon of Bowken II. Bowken IIa is a small orange moon with signs of large scale volcanic activity. Probes show a thin layer of volcanic gas and potential mineral prospecting sites.
+
+The second moon of Bowken II was hard to document. To begin, Bowken IIb appears to be a very large asteroid with a very elliptical orbit. From the surface, it appears there may have once been machinery present and active. I ordered a small team to chart the asteroid, however, it seems as if they have disappeared. Their suits and equipment were left behind, damaged. A second team went looking for the bodies, but they report that they were unable to locate any signs of where the surveyors might be. For now, I have recalled the team and have deemed this body unsafe until more research is conducted.
+
+# 2181
+## Northstation
+During this year, a large fleet of civilian and military vessels arrived in the Bowken system. Captain David Bowken has returned with the Dynubis and intends to lead an away mission onto the surface of Bowken II. The intent is to find out how intelligent life is on the planet. Meanwhile, the rest of the arriving fleet begins construction of a space station called, "North Station". The station should support a crew of 14 and the returning Bowken II expedition. After the completion of the station, most of the ships leave the system, only keeping a handful of military vessels and the Dynubis within the system.
+
+The Bowken II expeditionary team lands on Bowken II and make contact with an industrial settlement. The first word said by the alien was "Danust", and thus Bowken II was renamed. The expedition continued the surveing, successfully gathering that long ago, Danust was home to a much larger, advanced empire. It appears this empire started a nuclear war, nuking itself back to the stone age. Danust is now home to 4 classes of people;
+
+1.) The Remnants, a loose confederation of ancient cities which have technology comparable to our own, but due to the crumbling of their society have now stagnated into the Remanent Confederation.
+
+2.) The Frontier, independent settlements scattered across the surface. These settlements have a technology level comparable to Earth’s Victorian era.
+
+3.) The Kingdoms, a few large feudal societies exist on the planet. Although their technological development is on par with medieval Europe, they are the largest population on this planet. Some kingdoms seem to have traded with other settlements and gained advanced technology, however, they don’t seem to have the knowledge to replicate it. 
+
+4.) The Nomads, primitive nomadic tribes which wandered the surface with herds of livestock and stone age tools. There have been reports of The Nomads settling around remnant ruins and seizing small amounts of remnant technology as holy sites.
+
+On the return trip, the Danust expeditionary team began experiencing disease like symptoms. They died shortly after and their ship was destroyed, after filing reports to The Federation about the incident, a ban was placed on travel to the Danust surface.
+
+# 2190
+## Olympus
+Northstation had grow too big, and there were now regular resource prospecting missions throughout the system. As a result, a combined effort of Barbossa Research and Starbound Xenotechnologies, The Federation began the Olympus project. With the initial intent to build 5 stations within the new system.
